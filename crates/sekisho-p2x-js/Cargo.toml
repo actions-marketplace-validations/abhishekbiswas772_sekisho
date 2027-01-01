@@ -11,7 +11,7 @@ repository.workspace = true
 sekisho-core.workspace = true
 sekisho-p2x.workspace = true
 oxc_allocator = "0.164.0"
-oxc_ast = "0.164.0"
+oxc_ast = "0.165.1"
 oxc_parser = { version = "0.164.0", default-features = false }
 oxc_span = "0.164.0"
 oxc_syntax = "0.164.0"
